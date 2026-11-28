@@ -1,0 +1,14 @@
+# Python
+requests[socks]>=2.31.0
+
+# Tor es opcional (SOCKS en 127.0.0.1:9050)
+# Debian/Ubuntu: sudo apt install tor
+# Fedora:        sudo dnf install tor
+# Arch:          sudo pacman -S tor
+
+# Dependencias del sistema (las instala install.sh):
+# hostapd   - punto de acceso WiFi
+# dnsmasq   - DHCP + DNS
+# iw        - gestion de interfaces WiFi
+# iptables  - redireccion de puertos y aislamiento
+# openssl   - certificado HTTPS autofirmado
